@@ -1521,6 +1521,7 @@ https://scetv.shamon-cable.net:8443/StarGoldSelect/tracks-v1a1/mono.m3u8
 http://ranapkz.site/TATABD/play.php?id=221257&format=.m3u8|User-Agent=RANAPK
 http://103.205.132.29:8081/StarGoldSelect/index.m3u8
 http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
+https://livetv.shamon-cable.net/proxy/proxy.php?id=a6c447e20ff3107a41e6ea6d582c06df48f9&format=.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L51b2CFN/Star-Gold-Thirils.jpg" group-title="Movie",90.STAR GOLD THRILLS
 http://172.105.123.238:18002/play/a06z
 http://xtv.ooo:8080/kamran800/800kamran/221258.ts
