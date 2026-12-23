@@ -663,7 +663,7 @@ https://s3.itcnbd.live/server-12/stream/Mjg.m3u8
 http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=aa206fc9ad54ca027ea86675f76300a0bce6&format=.m3u8
 http://103.205.132.29:8081/Star-select-1/index.m3u8
-http://198.195.239.50:8095/STAR.SPORTS-SEL1.HD/index.m3u8
+https://sadid.ziboplay.info/server/STAR.SPORTS-SEL1.HD.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qgfTX2z3/IMG-1741986511576-2.png" group-title="Sports",48.STAR SPORTS SELECT 2 HD
 http://webhop.xyz:8080/shoaib/shoaib/148801
 http://xtv.ooo:8080/kamran800/800kamran/167579.ts
@@ -696,7 +696,7 @@ https://s3.itcnbd.live/server-12/stream/MTY.m3u8
 http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=c2bca5589f77f8e63b180a6a214bd04712a3&format=.m3u8
 http://103.205.132.29:8081/Star-select-2/index.m3u8
-http://198.195.239.50:8095/STAR.SPORTS-SEL2.HD/index.m3u8
+https://sadid.ziboplay.info/server/STAR.SPORTS.SEL.2.HD.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xdyRP2Sg/IMG-20260614-023554.jpg" group-title="Sports",49.UNITE8 SPORTS HD 1
 http://xtv.ooo:8080/kamran800/800kamran/346241.ts
 https://restream-bay.vercel.app/chuchhi?id=206315&format=.m3u8
