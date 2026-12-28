@@ -1431,6 +1431,7 @@ http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=0e371cb54e68440c173a0824e601cfcccc44&format=.m3u8
 http://103.205.132.29:8081/Colors-bangla-cinema/index.m3u8
 https://sadid.ziboplay.info/server/COLORS.BANGLA.CINEMA.m3u8
+http://s3.sm-monirul.top/@sm_iptv_bd/COLORS.BANGLA.CINEMA/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x8wqN7zh/Colors-Cineplex-Bollywood.jpg" group-title="Movie",85.COLORS CINEPLEX BOLLYWOOD
 http://opplex.tv:8080/live/315587154/331264554/112983.ts
 https://colorsscreen.com/live.php?id=1763&extension=.m3u8|Referer=https://colorsscreen.com/
@@ -1563,12 +1564,12 @@ https://fifabangladesh.top/tvdx/play.php?id=737325&format=.m3u8
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/210.ts
 https://mini.allinonereborn.site/tatatv/tata6n.php?id=732&format=.m3u8
 https://scetv.shamon-cable.net:8443/StarGoldSelect/tracks-v1a1/mono.m3u8
-http://ranapkz.site/TATABD/play.php?id=221257&format=.m3u8|User-Agent=RANAPK
 http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6c447e20ff3107a41e6ea6d582c06df48f9&format=.m3u8
 http://103.205.132.29:8081/StarGoldSelect/index.m3u8
 https://sadid.ziboplay.info/server/STAR.GOLD.SEL.HD.m3u8
 http://s3.sm-monirul.top/@sm_iptv_bd/STAR.GOLD.SEL.HD/index.m3u8
+http://ranapk-playlist.site/TATABD/play.php?id=221257&format=.m3u8|User-Agent=RANAPK
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L51b2CFN/Star-Gold-Thirils.jpg" group-title="Movie",90.STAR GOLD THRILLS
 http://172.105.123.238:18002/play/a06z
 http://xtv.ooo:8080/kamran800/800kamran/221258.ts
