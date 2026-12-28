@@ -553,6 +553,7 @@ http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=4fe1b0eea380c3dfee962386fd856f5e96e0&format=.m3u8
 http://103.205.132.29:8081/Star-sports-1/index.m3u8
 https://sadid.ziboplay.info/server/STAR.SPORTS1.HD.m3u8
+https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6Qx85GcT/IMG-1741985990388.png" group-title="Sports",43.STAR SPORTS 1 HINDI HD
 https://static.wikia.nocookie.net/logopedia/images/8/89/SS1Hindi.jpg/revision/latest?cb=20191214225552
 http://xtv.ooo:8080/kamran800/800kamran/167573.ts
@@ -666,6 +667,7 @@ http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=aa206fc9ad54ca027ea86675f76300a0bce6&format=.m3u8
 http://103.205.132.29:8081/Star-select-1/index.m3u8
 https://sadid.ziboplay.info/server/STAR.SPORTS-SEL1.HD.m3u8
+https://flussonic.defineatoz.com/starsportsselect1/tracks-v1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qgfTX2z3/IMG-1741986511576-2.png" group-title="Sports",48.STAR SPORTS SELECT 2 HD
 http://webhop.xyz:8080/shoaib/shoaib/148801
 http://xtv.ooo:8080/kamran800/800kamran/167579.ts
@@ -691,7 +693,6 @@ https://hls-coolxtream.vercel.app/channel/167579&format=.m3u8
 https://stream.kliv.in/nex/oppx2_167579.m3u8
 https://fifabangladesh.top/tvdx/play.php?id=373201&format=.m3u8
 http://198.195.239.50:8095/STAR.SPORTS.SEL.2.HD/video.m3u8
-https://flussonic.defineatoz.com/starsportsselect2sw/tracks-v1a1/mono.m3u8
 https://ranapkz.site/TATABD/play.php?id=167579&format=.m3u8|User-Agent=RANAPK
 https://livetv.shamon-cable.net:8443/Star-select-2/tracks-v1a1/mono.m3u8
 https://s3.itcnbd.live/server-12/stream/MTY.m3u8
@@ -699,6 +700,7 @@ http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=c2bca5589f77f8e63b180a6a214bd04712a3&format=.m3u8
 http://103.205.132.29:8081/Star-select-2/index.m3u8
 https://sadid.ziboplay.info/server/STAR.SPORTS.SEL.2.HD.m3u8
+https://flussonic.defineatoz.com/starsportsselect2sw/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xdyRP2Sg/IMG-20260614-023554.jpg" group-title="Sports",49.UNITE8 SPORTS HD 1
 http://xtv.ooo:8080/kamran800/800kamran/346241.ts
 https://restream-bay.vercel.app/chuchhi?id=206315&format=.m3u8
@@ -723,8 +725,8 @@ https://hls-coolxtream.vercel.app/channel/444333&format=.m3u8
 https://stream.kliv.in/nex/oppx2_444333.m3u8
 http://xott.live/live/51053405/030451053405/444333.ts
 http://ranapkz.site/TATABD/play.php?id=444333&format=.m3u8|User-Agent=RANAPK
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=373343&format=.m3u8
 http://103.114.11.37:8081/Unite8-sports-2/index.m3u8?token=sbox
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=373343&format=.m3u8
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/603/logo/240x240/mobile_logo_237244001666780563.png" group-title="Sports",51.SONY SPORTS TEN 1 HD
 http:8080/kamran800/800kamran/167570.ts
 https://mhdstream.com/sliv/stream.m3u8?id=7541236|Referer=https://mhdstream.com/sliv/
@@ -815,6 +817,7 @@ http://ranapkz.site/TATABD/play.php?id=217968&format=.m3u8|User-Agent=RANAPK
 http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
 http://103.205.132.29:8081/PTV/index.m3u8
 https://sadid.ziboplay.info/server/PTV-SPORTS-HD.m3u8
+https://flussonic.defineatoz.com/PTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/prtg9Jdk/A-Sports-2.png" group-title="Sports",56. A SPORTS HD
 http://xtv.ooo:8080/kamran800/800kamran/219689.ts
 https://crichd.onlinetvbd.com/m3u8.php/asportshd.m3u8
@@ -839,8 +842,8 @@ https://allinonereborn.online/opplex/live8.php?id=219689&format=.m3u8
 https://hls-coolxtream.vercel.app/channel/219689&format=.m3u8
 https://stream.kliv.in/ROPX/opp233/219689.m3u8
 https://tvsen7.aynaott.com/asports-bkp/index.m3u8
-http://ranapk-playlist.site/TATABD/play.php?id=219689&format=.m3u8|User-Agent=RANAPK
 http://103.114.11.37:8081/A-Sports/index.m3u8?token=sbox
+http://ranapk-playlist.site/TATABD/play.php?id=219689&format=.m3u8|User-Agent=RANAPK
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8cBxLfJG/Ten-Sports-2.png" group-title="Sports",57.TEN SPORTS HD
 http://45.148.145.57/Pak_tenSP/index.m3u8
 http://atg100.xyz//UL33K17/SYC4T9D/63176
