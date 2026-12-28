@@ -1042,8 +1042,8 @@ https://breotv.com/sliv/stream.m3u8?id=1000009253|Referer=https://breotv.com/
 https://xfireflix.my.id/mac.php?id=944607.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009253|Referer=https://techandeat.online/
 http://live.balajibroadband.com:3500/live/1393.m3u8
-http://ranapk-playlist.site/TATABD/play.php?id=112979&format=.m3u8|User-Agent=RANAPK
 http://mac.ziboplay.co/play/live.php?mac=00:1A:79:F5:10:97&stream=944607&extension=m3u8
+http://ranapk-playlist.site/TATABD/play.php?id=112979&format=.m3u8|User-Agent=RANAPK
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/2419/logo/240x240/mobile_logo_287412001666784602.png" group-title="Movie",66.SONY PIX HD
 https://keralamaxtv.com/sliv/stream.php?id=785|Referer=https://keralamaxtv.com/
 http://opplex.ch/23jan.waqar/992211/66224
@@ -1115,8 +1115,8 @@ https://xfireflix.my.id/mac.php?id=373069.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009273|Referer=https://techandeat.online/
 http://live.balajibroadband.com:3500/live/474.m3u8
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=373069&format=.m3u8
-http://ranapk-playlist.site/TATABD/play.php?id=104192&format=.m3u8|User-Agent=RANAPK
 http://mac.ziboplay.co/play/live.php?mac=00:1A:79:F5:10:97&stream=373069&extension=m3u8
+http://ranapk-playlist.site/TATABD/play.php?id=104192&format=.m3u8|User-Agent=RANAPK
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa8YiA52CsTkEmROetEbPCohv4kJMrL-SqJA&usqp=CAU" group-title="Entertainment",71.AND TV HD
 http://opplex.tv:8080//315587154/331264554/66172
 https://allottplay.com/tv/toffee/live.php?id=and_tv_hd&format=.m3u8
@@ -1396,6 +1396,7 @@ http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8
 http://live.balajibroadband.com:3500/live/1477.m3u8
 http://ranapk-playlist.site/TATABD/play.php?id=206315&format=.m3u8|User-Agent=RANAPK
 https://sadid.ziboplay.info/server/COLORS.CINEPLEX.HD.m3u8
+http://s3.sm-monirul.top/@sm_iptv_bd/COLORS.CINEPLEX.HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QtssCfj5/IMG-1745301793301-2.png" group-title="Movie",84.COLORS BANGLA CINEMA
 http://xtv.ooo:8080/kamran800/800kamran/66163.ts
 https://play.denver1769.fun/Play/Z5/index3.m3u8?id=0-9-zeetvhd|User-Agent=Denver1769
@@ -1562,6 +1563,7 @@ http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6c447e20ff3107a41e6ea6d582c06df48f9&format=.m3u8
 http://103.205.132.29:8081/StarGoldSelect/index.m3u8
 https://sadid.ziboplay.info/server/STAR.GOLD.SEL.HD.m3u8
+http://s3.sm-monirul.top/@sm_iptv_bd/STAR.GOLD.SEL.HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L51b2CFN/Star-Gold-Thirils.jpg" group-title="Movie",90.STAR GOLD THRILLS
 http://172.105.123.238:18002/play/a06z
 http://xtv.ooo:8080/kamran800/800kamran/221258.ts
@@ -1620,6 +1622,7 @@ http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
 https://livetv.shamon-cable.net/proxy/proxy.php?id=93f0ae3f22ea3916545a841238fd4a0b5c69&format=.m3u8
 http://103.205.132.29:8081/Star-Movies/index.m3u8
 https://sadid.ziboplay.info/server/STAR.MOVIES.HD.m3u8
+http://s3.sm-monirul.top/@sm_iptv_bd/STAR.MOVIES.HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XqTqxgyn/IMG-1739523308486-2.png" group-title="Movie",92.STAR UTSAV GOLD
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPdFlRKMbygMpRB78KMf4IiQHvynbFPuDg_fDSM92Gg&s
 http://xtv.ooo:8080//kamran800/800kamran/66315.ts
